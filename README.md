@@ -1176,7 +1176,6 @@ Avoid global Mininet cleanup commands when other network experiments are active.
 | Source code verification | Completed |
 | Dataset integrity verification | Completed |
 | Reproducibility package | Available |
-| Research report | In preparation |
 
 ---
 
