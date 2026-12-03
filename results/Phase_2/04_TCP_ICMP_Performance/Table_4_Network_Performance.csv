@@ -1,0 +1,17 @@
+configuration,scan_profile,tcp_completion_percent_mean,tcp_completion_percent_sample_sd,tcp_completion_percent_defined_trials,mean_completed_tcp_receiver_mbps_mean,mean_completed_tcp_receiver_mbps_sample_sd,mean_completed_tcp_receiver_mbps_defined_trials,icmp_packet_loss_percent_mean,icmp_packet_loss_percent_sample_sd,icmp_packet_loss_percent_defined_trials,mean_icmp_rtt_ms_mean,mean_icmp_rtt_ms_sample_sd,mean_icmp_rtt_ms_defined_trials
+Static,fast,100.0,0.0,3,93.954229,0.044357,3,0.0,0.0,3,10.980723,0.010644,3
+Static,paced,100.0,0.0,3,93.931412,0.04546,3,0.0,0.0,3,10.981546,0.013952,3
+Periodic 10 s,fast,69.84127,2.749287,3,93.941929,0.010706,3,0.376648,0.326187,3,11.546379,0.031386,3
+Periodic 10 s,paced,69.84127,2.749287,3,93.950094,0.028129,3,0.251099,0.28767,3,11.524474,0.044854,3
+Periodic 30 s,fast,88.888889,2.749287,3,93.922202,0.013357,3,0.188324,0.326187,3,11.214238,0.007847,3
+Periodic 30 s,paced,87.301587,2.749287,3,93.930057,0.03474,3,0.0,0.0,3,11.172095,0.024602,3
+Periodic 60 s,fast,95.238095,0.0,3,93.922021,0.021892,3,0.125549,0.217458,3,11.055679,0.005894,3
+Periodic 60 s,paced,95.238095,0.0,3,93.949226,0.038835,3,0.188324,0.326187,3,11.06519,0.010113,3
+Adaptive-all,fast,68.253968,5.498574,3,93.903594,0.057302,3,0.753296,1.304746,3,11.480463,0.025978,3
+Adaptive-all,paced,71.428571,8.247861,3,93.938764,0.039099,3,0.564972,0.0,3,11.450626,0.047661,3
+Selective without budget,fast,92.063492,2.749287,3,93.899311,0.019362,3,0.251099,0.434915,3,11.293461,0.027744,3
+Selective without budget,paced,93.650794,2.749287,3,93.94757,0.036941,3,0.125549,0.108729,3,11.102998,0.022644,3
+Selective legacy budget,fast,93.650794,2.749287,3,93.945849,0.010118,3,0.0,0.0,3,11.14446,0.021543,3
+Selective legacy budget,paced,85.714286,0.0,3,93.983518,0.017268,3,0.188324,0.188324,3,11.111935,0.01745,3
+Queued selective MTD (Proposed),fast,93.650794,2.749287,3,93.928582,0.006208,3,0.062775,0.108729,3,11.139206,0.02095,3
+Queued selective MTD (Proposed),paced,92.063492,7.27393,3,93.967549,0.041635,3,0.0,0.0,3,11.091442,0.024032,3

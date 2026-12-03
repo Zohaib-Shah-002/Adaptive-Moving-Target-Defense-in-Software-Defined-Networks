@@ -1,0 +1,21 @@
+{
+  "protocol": "phase2c-v1",
+  "parent_source_sha256": {
+    "test_selective_policy.py": "57621580e1c7e2cdddc44a6ef289f31a1d9b998dec537a91013ec946641bffcb",
+    "identity_http.py": "1ce5df64ed5fca0c3eac9eddb9d07e78fd4c12680d7687d9c03a6f61421aa5ea",
+    "scan_policy.py": "7db440c611cc95ace288134a7d3ea9d5ac173313cbef8eeb1f1ad2fbe98b1d99",
+    "selective_policy.py": "4e2ffbc3f0926fda95fa5ae99fa8dbb07f15e1c8837714e21a00072f9e57f312",
+    "test_comparison.py": "4c195796fed4b364db38446d23e187c37896fde57c6cf2be59b48d3d619e1c9e",
+    "test_scan_policy.py": "83010f188bdbcb5bd5e26be3fd586cc68c7bb9f0063b5a7f290a51657696ce77",
+    "run_comparison.py": "e58a50069cf291d66f0fc16a31e55a6dcd67db1b85a2e7078f05929201c34778",
+    "run_phase2.py": "98e9eebfaca940473e1efc9e85f83f2a2d867e962e5db9e008d0c3c38cf4c545",
+    "phase2_controller.py": "67274c55b5ce234670a281537d2ed4eafdaa110651c8fc0c7a15c4d04033f48b",
+    "phase2_forwarding.py": "db9b9a0d1d7abbf9bdf030c70a581e9996070869a1ccfd52e6b3f505dd6523ef"
+  },
+  "new_file_sha256": {
+    "PHASE2C_README.txt": "002bb3c714ff16134aeddd929f84be7bb187d2e0cce37d696931184cd124118c",
+    "run_phase2c.py": "948f33849a99d6bb9a58f9a4918b01ee7c76b5886403da749cfcc2f4365abf95",
+    "phase2c_controller.py": "688add08d46115f8c3a5462279e68b90e8d3358fc08e891e600704ab8f5de633",
+    "test_phase2c.py": "fb147df21d76b6b233ba50d747aa4c8ddc84651809ee18a4b4254e99c92c4968"
+  }
+}

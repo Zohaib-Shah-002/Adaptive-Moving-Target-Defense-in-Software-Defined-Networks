@@ -1,0 +1,17 @@
+configuration,scan_profile,mean_controller_cpu_percent_one_core_mean,mean_controller_cpu_percent_one_core_sample_sd,mean_controller_cpu_percent_one_core_defined_trials,mean_controller_rss_mib_mean,mean_controller_rss_mib_sample_sd,mean_controller_rss_mib_defined_trials,managed_flowmods_sent_mean,managed_flowmods_sent_sample_sd,managed_flowmods_sent_defined_trials
+Static,fast,2.955934,0.038695,3,53.574762,0.191896,3,0.0,0.0,3
+Static,paced,2.480004,0.064211,3,53.605469,0.067658,3,0.0,0.0,3
+Periodic 10 s,fast,3.049238,0.054171,3,53.494729,0.252029,3,2108.0,0.0,3
+Periodic 10 s,paced,2.591349,0.008676,3,53.525693,0.189381,3,2108.0,0.0,3
+Periodic 30 s,fast,2.936732,0.022288,3,53.615654,0.067236,3,620.0,0.0,3
+Periodic 30 s,paced,2.441456,0.006781,3,53.42602,0.355331,3,620.0,0.0,3
+Periodic 60 s,fast,2.838467,0.041602,3,53.463534,0.285739,3,248.0,0.0,3
+Periodic 60 s,paced,2.41184,0.011521,3,53.418027,0.363244,3,248.0,0.0,3
+Adaptive-all,fast,3.020379,0.043205,3,53.500723,0.223087,3,1694.666667,71.591433,3
+Adaptive-all,paced,2.603183,0.051706,3,53.431932,0.346847,3,1612.0,124.0,3
+Selective without budget,fast,2.99615,0.050693,3,53.518273,0.202506,3,894.666667,46.188022,3
+Selective without budget,paced,2.474266,0.036773,3,53.470643,0.280313,3,482.666667,19.731531,3
+Selective legacy budget,fast,2.900354,0.034299,3,53.623287,0.106682,3,496.0,0.0,3
+Selective legacy budget,paced,2.458564,0.055508,3,53.446633,0.408903,3,430.666667,25.403412,3
+Queued selective MTD (Proposed),fast,3.024893,0.064539,3,53.581103,0.145379,3,496.0,0.0,3
+Queued selective MTD (Proposed),paced,2.51024,0.042012,3,53.565867,0.121903,3,416.0,84.0,3

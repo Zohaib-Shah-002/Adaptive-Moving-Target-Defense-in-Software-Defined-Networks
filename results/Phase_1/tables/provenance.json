@@ -1,0 +1,29 @@
+{
+  "source": "/mnt/data/MTD_SDN_formal_12run_results.zip",
+  "summary_sha256": "e958331642b0eaa45ee7c82573b47bd52c2646a7ec6e33d13d512318b3751c51",
+  "trial_count": 12,
+  "configurations": {
+    "Static": [
+      "static_r1",
+      "static_r2",
+      "static_r3"
+    ],
+    "MTD 10 s": [
+      "periodic_10s_r1",
+      "periodic_10s_r2",
+      "periodic_10s_r3"
+    ],
+    "MTD 30 s": [
+      "periodic_30s_r1",
+      "periodic_30s_r2",
+      "periodic_30s_r3"
+    ],
+    "MTD 60 s": [
+      "periodic_60s_r1",
+      "periodic_60s_r2",
+      "periodic_60s_r3"
+    ]
+  },
+  "aging_denominators_verified": true,
+  "figures": 12
+}

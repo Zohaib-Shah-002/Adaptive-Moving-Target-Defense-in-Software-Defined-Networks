@@ -1,0 +1,17 @@
+configuration,scan_profile,http_availability_percent_mean,http_availability_percent_sample_sd,http_availability_percent_defined_trials,mean_success_http_ms_mean,mean_success_http_ms_sample_sd,mean_success_http_ms_defined_trials
+Static,fast,100.0,0.0,3,29.007534,0.033514,3
+Static,paced,100.0,0.0,3,28.904322,0.072046,3
+Periodic 10 s,fast,98.493409,0.326187,3,29.719496,0.147536,3
+Periodic 10 s,paced,98.493409,0.326187,3,29.984933,0.124866,3
+Periodic 30 s,fast,99.435028,0.0,3,29.226604,0.09014,3
+Periodic 30 s,paced,99.623352,0.326187,3,29.152842,0.078849,3
+Periodic 60 s,fast,99.435028,0.0,3,29.248139,0.219208,3
+Periodic 60 s,paced,99.435028,0.0,3,29.185809,0.162948,3
+Adaptive-all,fast,98.618958,0.8492,3,29.716481,0.331927,3
+Adaptive-all,paced,98.870056,0.564972,3,29.564301,0.297647,3
+Selective without budget,fast,99.18393,0.28767,3,29.539977,0.061798,3
+Selective without budget,paced,99.372254,0.28767,3,29.26091,0.17628,3
+Selective legacy budget,fast,99.811676,0.0,3,29.277744,0.012874,3
+Selective legacy budget,paced,99.372254,0.28767,3,29.165452,0.212722,3
+Queued selective MTD (Proposed),fast,99.811676,0.0,3,29.13634,0.042628,3
+Queued selective MTD (Proposed),paced,99.497803,0.28767,3,29.162234,0.267683,3

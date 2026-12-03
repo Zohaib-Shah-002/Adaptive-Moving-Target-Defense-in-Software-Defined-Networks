@@ -1,0 +1,49 @@
+figure,metric,configuration,trials,mean,sample_sd,trial_values
+01_delayed_reachability,aged_endpoint_reachability_percent,Static,3,100.00000000,0.00000000,100.0;100.0;100.0
+01_delayed_reachability,aged_endpoint_reachability_percent,MTD 10 s,3,41.95761667,3.47228646,39.13043;45.83333;40.90909
+01_delayed_reachability,aged_endpoint_reachability_percent,MTD 30 s,3,75.00000000,0.00000000,75.0;75.0;75.0
+01_delayed_reachability,aged_endpoint_reachability_percent,MTD 60 s,3,87.50000000,0.00000000,87.5;87.5;87.5
+02_service_discovery,mean_services_found,Static,3,3.00000000,0.00000000,3.0;3.0;3.0
+02_service_discovery,mean_services_found,MTD 10 s,3,2.87500000,0.12500000,2.875;3.0;2.75
+02_service_discovery,mean_services_found,MTD 30 s,3,3.00000000,0.00000000,3.0;3.0;3.0
+02_service_discovery,mean_services_found,MTD 60 s,3,3.00000000,0.00000000,3.0;3.0;3.0
+03_http_availability,availability_percent,Static,3,100.00000000,0.00000000,100.0;100.0;100.0
+03_http_availability,availability_percent,MTD 10 s,3,99.02013333,0.17344138,99.12791;98.82006;99.11243
+03_http_availability,availability_percent,MTD 30 s,3,99.68456000,0.11191142,99.62085;99.81378;99.61905
+03_http_availability,availability_percent,MTD 60 s,3,100.00000000,0.00000000,100.0;100.0;100.0
+04_http_latency,mean_success_latency_ms,Static,3,35.56215333,0.29122732,35.24425;35.62615;35.81606
+04_http_latency,mean_success_latency_ms,MTD 10 s,3,34.49825000,0.66602801,34.85589;33.7298;34.90906
+04_http_latency,mean_success_latency_ms,MTD 30 s,3,35.72020667,0.18268345,35.58704;35.64511;35.92847
+04_http_latency,mean_success_latency_ms,MTD 60 s,3,35.29399667,0.87308245,35.63497;34.30188;35.94514
+05_tcp_completion,throughput_completed,Static,3,10.33333333,0.57735027,10.0;10.0;11.0
+05_tcp_completion,throughput_completed,MTD 10 s,3,7.00000000,0.00000000,7.0;7.0;7.0
+05_tcp_completion,throughput_completed,MTD 30 s,3,10.00000000,0.00000000,10.0;10.0;10.0
+05_tcp_completion,throughput_completed,MTD 60 s,3,10.00000000,0.00000000,10.0;10.0;10.0
+06_packet_loss,packet_loss_percent,Static,3,0.00000000,0.00000000,0.0;0.0;0.0
+06_packet_loss,packet_loss_percent,MTD 10 s,3,0.73978333,0.30680287,0.92348;0.91027;0.3856
+06_packet_loss,packet_loss_percent,MTD 30 s,3,0.34333000,0.19871881,0.12755;0.38363;0.51881
+06_packet_loss,packet_loss_percent,MTD 60 s,3,0.08487000,0.07350069,0.0;0.1269;0.12771
+07_controller_cpu,mean_controller_cpu_percent_one_core,Static,3,1.56192667,0.08419620,1.46556;1.59897;1.62125
+07_controller_cpu,mean_controller_cpu_percent_one_core,MTD 10 s,3,1.78826667,0.06928995,1.7937;1.71642;1.85468
+07_controller_cpu,mean_controller_cpu_percent_one_core,MTD 30 s,3,1.64386667,0.12201830,1.67175;1.51032;1.74953
+07_controller_cpu,mean_controller_cpu_percent_one_core,MTD 60 s,3,1.61770667,0.09633249,1.58231;1.54408;1.72673
+08_openflow_updates,managed_flowmod_counter_delta,Static,3,0.00000000,0.00000000,0.0;0.0;0.0
+08_openflow_updates,managed_flowmod_counter_delta,MTD 10 s,3,2108.00000000,0.00000000,2108.0;2108.0;2108.0
+08_openflow_updates,managed_flowmod_counter_delta,MTD 30 s,3,620.00000000,0.00000000,620.0;620.0;620.0
+08_openflow_updates,managed_flowmod_counter_delta,MTD 60 s,3,248.00000000,0.00000000,248.0;248.0;248.0
+09_mutation_count,mutation_count,Static,3,0.00000000,0.00000000,0.0;0.0;0.0
+09_mutation_count,mutation_count,MTD 10 s,3,17.00000000,0.00000000,17.0;17.0;17.0
+09_mutation_count,mutation_count,MTD 30 s,3,5.00000000,0.00000000,5.0;5.0;5.0
+09_mutation_count,mutation_count,MTD 60 s,3,2.00000000,0.00000000,2.0;2.0;2.0
+10_mutation_duration,mean_mutation_ms,Static,0,,,
+10_mutation_duration,mean_mutation_ms,MTD 10 s,3,123.58110000,0.25790545,123.31112;123.60724;123.82494
+10_mutation_duration,mean_mutation_ms,MTD 30 s,3,124.70873333,2.00271806,123.041;126.93;124.1552
+10_mutation_duration,mean_mutation_ms,MTD 60 s,3,127.50516667,3.57718061,130.8415;127.946;123.728
+11_tcp_throughput,mean_completed_tcp_receiver_mbps,Static,3,94.02454333,0.03061291,94.02557;94.05463;93.99343
+11_tcp_throughput,mean_completed_tcp_receiver_mbps,MTD 10 s,3,94.04248667,0.04035390,94.08632;94.03426;94.00688
+11_tcp_throughput,mean_completed_tcp_receiver_mbps,MTD 30 s,3,94.03559000,0.02937092,94.04151;94.00371;94.06155
+11_tcp_throughput,mean_completed_tcp_receiver_mbps,MTD 60 s,3,94.02962333,0.01486365,94.04363;94.01403;94.03121
+12_controller_memory,mean_controller_rss_mib,Static,3,53.15459000,0.06660943,53.07775;53.19009;53.19593
+12_controller_memory,mean_controller_rss_mib,MTD 10 s,3,53.16654333,0.09768955,53.06106;53.18467;53.2539
+12_controller_memory,mean_controller_rss_mib,MTD 30 s,3,53.11076667,0.11779040,52.98949;53.11808;53.22473
+12_controller_memory,mean_controller_rss_mib,MTD 60 s,3,53.15212667,0.10301758,53.04078;53.17155;53.24405

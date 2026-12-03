@@ -1,0 +1,18 @@
+# Python environments
+.venv*/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Temporary runtime files
+*.log
+runtime/
+
+# Generated experiments
+results/professor_phase1/
+results/phase2_final_v1/
+reproduced_*/
+
+# Compressed archives
+*.zip
+*.tar.gz

@@ -1,0 +1,17 @@
+configuration,scan_profile,host_discovery_precision_percent_mean,host_discovery_precision_percent_sample_sd,host_discovery_precision_percent_defined_trials,host_discovery_recall_percent_mean,host_discovery_recall_percent_sample_sd,host_discovery_recall_percent_defined_trials,host_discovery_accuracy_percent_mean,host_discovery_accuracy_percent_sample_sd,host_discovery_accuracy_percent_defined_trials,host_discovery_classified_coverage_percent_mean,host_discovery_classified_coverage_percent_sample_sd,host_discovery_classified_coverage_percent_defined_trials,mean_protected_mac_identity_recall_percent_mean,mean_protected_mac_identity_recall_percent_sample_sd,mean_protected_mac_identity_recall_percent_defined_trials
+Static,fast,100.0,0.0,3,100.0,0.0,3,100.0,0.0,3,100.0,0.0,3,100.0,0.0,3
+Static,paced,100.0,0.0,3,100.0,0.0,3,100.0,0.0,3,100.0,0.0,3,100.0,0.0,3
+Periodic 10 s,fast,100.0,0.0,3,100.0,0.0,3,100.0,0.0,3,99.666667,0.57735,3,96.296296,6.415003,3
+Periodic 10 s,paced,100.0,0.0,3,100.0,0.0,3,100.0,0.0,3,100.0,0.0,3,66.666667,0.0,3
+Periodic 30 s,fast,100.0,0.0,3,100.0,0.0,3,100.0,0.0,3,100.0,0.0,3,100.0,0.0,3
+Periodic 30 s,paced,100.0,0.0,3,100.0,0.0,3,100.0,0.0,3,100.0,0.0,3,100.0,0.0,3
+Periodic 60 s,fast,100.0,0.0,3,100.0,0.0,3,100.0,0.0,3,100.0,0.0,3,100.0,0.0,3
+Periodic 60 s,paced,100.0,0.0,3,100.0,0.0,3,100.0,0.0,3,100.0,0.0,3,77.777778,38.490018,3
+Adaptive-all,fast,100.0,0.0,3,100.0,0.0,3,100.0,0.0,3,98.555556,0.19245,3,88.888889,11.111111,3
+Adaptive-all,paced,100.0,0.0,2,100.0,0.0,2,100.0,0.0,3,98.333333,0.57735,3,66.666667,33.333333,3
+Selective without budget,fast,100.0,0.0,2,100.0,0.0,2,100.0,0.0,3,95.0,0.666667,3,100.0,0.0,3
+Selective without budget,paced,100.0,0.0,2,100.0,0.0,2,100.0,0.0,3,96.0,0.0,3,100.0,0.0,3
+Selective legacy budget,fast,100.0,0.0,3,100.0,0.0,3,100.0,0.0,3,98.222222,0.19245,3,100.0,0.0,3
+Selective legacy budget,paced,100.0,0.0,2,100.0,0.0,2,100.0,0.0,3,96.333333,1.527525,3,88.888889,19.245009,3
+Queued selective MTD (Proposed),fast,100.0,0.0,3,100.0,0.0,3,100.0,0.0,3,98.222222,0.19245,3,100.0,0.0,3
+Queued selective MTD (Proposed),paced,100.0,0.0,2,100.0,0.0,2,100.0,0.0,3,97.0,1.0,3,88.888889,19.245009,3

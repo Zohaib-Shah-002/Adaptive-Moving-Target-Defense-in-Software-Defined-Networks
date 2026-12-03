@@ -1,0 +1,40 @@
+--- ryu/app/wsgi.py
++++ ryu/app/wsgi.py
+@@ -107,35 +107,14 @@
+ 
+ 
+ class _AlreadyHandledResponse(Response):
+-    # XXX: Eventlet API should not be used directly.
+-    from eventlet.wsgi import ALREADY_HANDLED
++    # Compatibility workaround for newer Eventlet versions.
++    ALREADY_HANDLED = object()
+     _ALREADY_HANDLED = ALREADY_HANDLED
+ 
+     def __call__(self, environ, start_response):
+         return self._ALREADY_HANDLED
+ 
+ 
+-def websocket(name, path):
+-    def _websocket(controller_func):
+-        def __websocket(self, req, **_):
+-            wrapper = WebSocketRegistrationWrapper(controller_func, self)
+-            ws_wsgi = hub.WebSocketWSGI(wrapper)
+-            ws_wsgi(req.environ, req.start_response)
+-            # XXX: In order to prevent the writing to a already closed socket.
+-            #      This issue is caused by combined use:
+-            #       - webob.dec.wsgify()
+-            #       - eventlet.wsgi.HttpProtocol.handle_one_response()
+-            return _AlreadyHandledResponse()
+-        __websocket.routing_info = {
+-            'name': name,
+-            'path': path,
+-            'methods': None,
+-            'requirements': None,
+-        }
+-        return __websocket
+-    return _websocket
+-
+-
+ class ControllerBase(object):
+     special_vars = ['action', 'controller']
+ 
